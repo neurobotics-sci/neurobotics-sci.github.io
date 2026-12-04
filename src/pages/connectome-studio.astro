@@ -1,0 +1,920 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const pageTitle = 'Connectome Studio v3.0 | Neurobotics™';
+---
+
+<BaseLayout title={pageTitle}>
+  <div class="cs-page">
+    <!-- 1. HERO SECTION (20-Second Looping Video) -->
+    <section class="cs-hero">
+      <div class="cs-hero-media">
+        <video
+          class="cs-hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="/assets/images/connectome-studio-diagram.png"
+        >
+          <source src="/assets/videos/connectome-studio-prior-art-morph-video.mp4" type="video/mp4" />
+        </video>
+        <div class="cs-hero-overlay"></div>
+      </div>
+
+      <div class="cs-container cs-hero-content">
+        <div class="cs-hero-layout">
+          <img
+            src="/assets/images/cyan-teal-neural-owl-full-logo.png"
+            alt="Glaux Neural Owl Mascot"
+            class="cs-hero-mascot"
+          />
+
+          <div class="cs-hero-text">
+            <span class="cs-badge">Bubo Sapiens Brain Atlas • v3.0</span>
+            <h1>
+              Connectome Studio <span class="cs-accent-gradient">3D</span>
+            </h1>
+            <p class="cs-lead">
+              From 2003 hand-drawn Brodmann maps to live 3D cognition. Watch a deterministic,
+              anatomically grounded synthetic nervous system route, regulate, and integrate
+              information in real time.
+            </p>
+            <div class="cs-hero-actions">
+              <a href="#walkthrough" class="cs-btn-primary">Watch Live Walkthrough</a>
+              <a href="#whitepaper" class="cs-btn-secondary">Read SBALF Architecture Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LIVE TELEMETRY STATS BAR -->
+    <section class="cs-stats-strip">
+      <div class="cs-container cs-stats-grid">
+        <div class="cs-stat">
+          <span class="cs-stat-num">44</span>
+          <span class="cs-stat-label">Mapped Anatomical Nodes</span>
+        </div>
+        <div class="cs-stat">
+          <span class="cs-stat-num">336</span>
+          <span class="cs-stat-label">White-Matter Tracts</span>
+        </div>
+        <div class="cs-stat">
+          <span class="cs-stat-num">458</span>
+          <span class="cs-stat-label">Axon Bundles</span>
+        </div>
+        <div class="cs-stat">
+          <span class="cs-stat-num">10 Hz</span>
+          <span class="cs-stat-label">Global Workspace Loop</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FULL 67-SECOND INTERACTIVE DEMO WALKTHROUGH -->
+    <section id="walkthrough" class="cs-section">
+      <div class="cs-container">
+        <div class="cs-section-header">
+          <span class="cs-eyebrow">Live Forensic Capture</span>
+          <h2>Stop Guessing Inside the Black Box</h2>
+          <p>
+            No cloud wrappers. No simulated mockups. This unedited 67-second capture shows
+            Connectome Studio v3.0 monitoring our live distributed brain fleet—transitioning
+            from 2D sagittal/coronal views into a rotatable 3D glass-brain with live tract isolation.
+          </p>
+        </div>
+
+        <div class="cs-video-frame">
+          <video
+            class="cs-demo-video"
+            controls
+            preload="metadata"
+            poster="/assets/images/connectome-full-atlas.png"
+          >
+            <source src="/assets/videos/neurobotics-3d-demo-video-small.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+
+        <ol class="cs-walkthrough-steps">
+          <li>
+            <span class="cs-timestamp">0:00 – 0:12</span>
+            <div>
+              <strong>Dual-Plane 2D Atlas &amp; Live Telemetry:</strong> Synchronized Sagittal and
+              Coronal views of the live 44-node, 334-tract connectome alongside real-time
+              neuromodulators (DA, NE, 5HT, ACh), Global Workspace (&Phi;) excess over null, and
+              the scrolling NeuralBus firehose.
+            </div>
+          </li>
+          <li>
+            <span class="cs-timestamp">0:13 – 0:22</span>
+            <div>
+              <strong>2D Anatomical Node Inspection:</strong> Selecting regions like
+              <code>Assoc.</code> and <code>Cerebellum</code> isolates their active pathways in
+              both planes and populates the Inspector with exact anatomical tracts.
+            </div>
+          </li>
+          <li>
+            <span class="cs-timestamp">0:23 – 0:34</span>
+            <div>
+              <strong>3D Glass-Brain &amp; Deep-Nuclei Isolation:</strong> Switching to 3D unfolds
+              the rotatable connectome. Selecting <code>Deep nuclei</code> isolates its live
+              projections, including <code>Deep nuclei → Premotor</code>.
+            </div>
+          </li>
+          <li>
+            <span class="cs-timestamp">0:35 – 0:49</span>
+            <div>
+              <strong>360° White-Matter Tract Forensics:</strong> Orbiting inside the 3D topology to
+              inspect individual fibres—including <code>Claustrum (GWT) → Social (TPJ)</code> and
+              <code>Assoc. → Sup. colliculus</code>—and their live ZeroMQ topics.
+            </div>
+          </li>
+          <li>
+            <span class="cs-timestamp">0:50 – 1:07</span>
+            <div>
+              <strong>Full-Connectome Orbit &amp; 2D Return:</strong> Restores all 44 nodes from
+              prefrontal cortex down to spinal segments (<code>C1–C4</code>, <code>C5–T1</code>,
+              <code>L–S</code>) before toggling cleanly back to the 2D atlas.
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. FOUR CORE DIAGNOSTIC PILLARS -->
+    <section class="cs-section cs-section-alt">
+      <div class="cs-container">
+        <div class="cs-section-header">
+          <span class="cs-eyebrow">Observability by Design</span>
+          <h2>Every Claim About the Brain Is Measured</h2>
+        </div>
+
+        <div class="cs-card-grid">
+          <article class="cs-card">
+            <h3>Interactive 3D Tract Isolation</h3>
+            <p>
+              Click any region—from <code>Deep nuclei → Premotor</code> to
+              <code>Claustrum → Social (TPJ)</code>—to isolate its exact incoming and outgoing
+              white-matter tracts in 3D space while inspecting the live NeuralBus firehose.
+            </p>
+          </article>
+
+          <article class="cs-card">
+            <h3>Live Neuromodulator Telemetry</h3>
+            <p>
+              Tracks real-time levels of Dopamine (VTA), Noradrenaline (Locus Coeruleus),
+              Serotonin (Raphe Nuclei), and Acetylcholine (Nucleus Basalis) from dedicated
+              biological sources, verifying both input sensitivity and downstream behavioral impact.
+            </p>
+          </article>
+
+          <article class="cs-card">
+            <h3>Measured Global Workspace (&Phi;)</h3>
+            <p>
+              The claustrum runs Baars’s Global Workspace at 10 Hz and scores cross-group
+              information integration live against circular-shift statistical nulls, requiring
+              more than 0.1 nats excess over chance coupling to count as integrated.
+            </p>
+          </article>
+
+          <article class="cs-card">
+            <h3>CI-Enforced Anatomical Spec</h3>
+            <p>
+              Generated directly from the running codebase and locked by SHA-256 connectome
+              fingerprints. Continuous integration fails if a single node, topic, or white-matter
+              tract drifts from the deployed architecture.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.5 CI/CD & OBSERVABILITY PIPELINE DIAGRAM -->
+    <section class="cs-section">
+      <div class="cs-container">
+        <div class="cs-section-header">
+          <span class="cs-eyebrow">DevOps Meets Neuroscience</span>
+          <h2>From Code Commit to Live Neural Observability</h2>
+          <p>
+            Connectome Studio acts as a live post-deployment validation gate. Every candidate
+            build is verified against real-time neuromodulator levels, behavioral signals, and
+            NeuralBus telemetry before traffic promotes to production—with automated rollback if
+            any gate fails.
+          </p>
+        </div>
+
+        <figure class="cs-diagram-frame">
+          <a
+            href="/assets/images/connectome-studio-diagram.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Click to view full-resolution diagram"
+          >
+            <img
+              src="/assets/images/connectome-studio-diagram.png"
+              alt="Neurobotics CI/CD Pipeline with Connectome Studio Observability from code commit to live neural activity insight"
+              loading="lazy"
+            />
+          </a>
+          <figcaption>
+            Click the diagram to open full resolution in a new tab.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5. DIAGNOSTIC VIEWS SHOWCASE (SCREENSHOTS) -->
+    <section class="cs-section">
+      <div class="cs-container">
+        <div class="cs-section-header">
+          <span class="cs-eyebrow">System Views</span>
+          <h2>Full-Atlas &amp; Single-Node Forensics</h2>
+        </div>
+
+        <div class="cs-gallery-grid">
+          <figure class="cs-figure">
+            <a
+              href="/assets/images/connectome-full-atlas.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cs-img-zoom"
+              title="Click to inspect full resolution"
+            >
+              <img
+                src="/assets/images/connectome-full-atlas.png"
+                alt="Connectome Studio 3D full brain atlas showing all active white-matter tracts, neuromodulator levels, and live Phi integration chart"
+                loading="lazy"
+              />
+            </a>
+            <figcaption>
+              <p class="cs-caption-lead">
+                <strong>Full-Atlas Dashboard (2D, 3D &amp; Bus):</strong> A live, interactive
+                command console for exploring the complete glass-brain topology—not a static render.
+              </p>
+              <ul class="cs-caption-list">
+                <li>
+                  <strong>Direct 3D Manipulation:</strong> Drag to rotate, shift-drag to pan, scroll
+                  to zoom, double-click to reset, or click any node or white-matter fibre to inspect
+                  its live pathways.
+                </li>
+                <li>
+                  <strong>Multi-Plane &amp; 2D Views:</strong> Switch instantly between the rotatable
+                  3D glass-brain (with anatomical wall projections), synchronized dual-plane
+                  <strong>2D Sagittal</strong> (anterior&nbsp;&harr;&nbsp;posterior) and
+                  <strong>Coronal</strong> (left&nbsp;&harr;&nbsp;right) projections, or the raw
+                  <strong>Bus</strong> view.
+                </li>
+                <li>
+                  <strong>Camera &amp; Overlay Controls:</strong> Snap to <code>SAGITTAL</code>,
+                  <code>CORONAL</code>, <code>AXIAL</code>, or <code>OBLIQUE</code> presets, toggle
+                  auto-<code>SPIN</code>, and turn reference <code>WALLS</code> or anatomical
+                  <code>LABELS</code> on and off.
+                </li>
+                <li>
+                  <strong>Tract Filtering &amp; Fleet Switching:</strong> Independently toggle
+                  Commissural, Projection, Association, Cerebellar, Neuromodulatory, Sensory, and
+                  System/I-O tract classes, and switch live feeds across robot identities
+                  (<code>ADAM</code>, <code>DAVID</code>, <code>ENOCH</code>, <code>EVE</code>,
+                  <code>HANNAH</code>, <code>RUTH</code>) or <code>DEMO</code> mode.
+                </li>
+                <li>
+                  <strong>Unified Live Telemetry:</strong> Pairs the spatial atlas with real-time
+                  neuromodulator bars, Global Workspace (&Phi;) excess over null, the node
+                  Inspector, and the scrolling NeuralBus firehose.
+                </li>
+              </ul>
+            </figcaption>
+          </figure>
+
+          <figure class="cs-figure">
+            <a
+              href="/assets/images/connectome-studio-node-detail-screenshot-crop.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cs-img-zoom"
+              title="Click to inspect full resolution"
+            >
+              <img
+                src="/assets/images/connectome-studio-node-detail-screenshot-crop.png"
+                alt="Connectome Studio node isolation mode highlighting a single node's white-matter tracts"
+                loading="lazy"
+              />
+            </a>
+            <figcaption>
+              <p class="cs-caption-lead">
+                <strong>Live Node Isolation &amp; Forensics:</strong> Click any anatomical region to
+                cut through visual noise and trace its exact real-time connections.
+              </p>
+              <ul class="cs-caption-list">
+                <li>
+                  <strong>Instant Pathway Focus:</strong> Selecting a hub like
+                  <code>Sup. colliculus</code> dims unrelated nodes and illuminates only its active
+                  incoming and outgoing white-matter tracts.
+                </li>
+                <li>
+                  <strong>Direct Fibre Inspection:</strong> Hover or click individual glowing
+                  pathways—such as links to <code>Thal-L</code>, <code>Social (TPJ)</code>, or
+                  <code>Cerebellum</code>—to verify live signal routing.
+                </li>
+                <li>
+                  <strong>Lesion &amp; Veto Verification:</strong> Built for falsifiable testing,
+                  allowing engineers to silence a single region and confirm in real time how the
+                  rest of the network adapts and self-reports.
+                </li>
+                <li>
+                  <strong>Deterministic Debugging:</strong> Pairs spatial tract isolation with live
+                  ZeroMQ topic inspection so every behavioral shift traces back to a specific node
+                  and message.
+                </li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BIOLOGICAL TWIN & ARCHITECTURE WHITEPAPER CTA -->
+    <section id="whitepaper" class="cs-section cs-cta-section">
+      <div class="cs-container cs-cta-box">
+        <div class="cs-cta-text">
+          <span class="cs-eyebrow">Beyond Robotics • The Biological Twin</span>
+          <h2>Explore the Full SBALF Architecture</h2>
+          <p>
+            Connectome Studio is both our operational diagnostic console for edge-native robotics
+            and the visual foundation for our long-term scientific mission: mathematically specified
+            biological twins designed to advance neurological research without animal testing.
+          </p>
+        </div>
+        <div class="cs-cta-actions">
+          <a
+            href="/assets/docs/sbalf-a-brain-based-architecture-for-embodied-cognition.pdf"
+            class="cs-btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Download Architecture Paper (PDF)
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. COMPANY MOTTO (KNOCKOUT VIDEO MASK) -->
+    <section class="cs-motto-section">
+      <div class="cs-container">
+        <div class="video-text-wrapper">
+          <video autoplay loop muted playsinline class="text-video-bg">
+            <source src="/assets/videos/glowing-exploding-connectome-nodes-tracts-axons.mp4" type="video/mp4" />
+          </video>
+
+          <div class="knockout-overlay">
+            <p class="video-masked-text">ESSE QUAM VIDERI</p>
+          </div>
+        </div>
+      </div>
+      </section>
+  </div>
+</BaseLayout>
+
+<style>
+  :root {
+    --cs-bg: #050511;
+    --cs-bg-alt: #090d18;
+    --cs-surface: rgba(13, 19, 34, 0.78);
+    --cs-border: rgba(56, 189, 248, 0.22);
+    --cs-border-hover: rgba(56, 189, 248, 0.55);
+    --cs-text: #e2e8f0;
+    --cs-muted: #94a3b8;
+    --cs-cyan: #38bdf8;
+    --cs-violet: #a855f7;
+    --cs-gold: #c89b3c;
+  }
+
+  .cs-page {
+    background-color: var(--cs-bg);
+    color: var(--cs-text);
+    line-height: 1.65;
+  }
+
+  .cs-container {
+    width: min(1160px, 92%);
+    margin-inline: auto;
+  }
+
+  /* HERO */
+  .cs-hero {
+    position: relative;
+    min-height: 78vh;
+    display: grid;
+    align-items: center;
+    overflow: hidden;
+    border-bottom: 1px solid var(--cs-border);
+  }
+
+  .cs-hero-media {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .cs-hero-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.88;
+  }
+
+  .cs-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(5, 5, 17, 0.2) 0%,
+      rgba(5, 5, 17, 0.45) 65%,
+      var(--cs-bg) 100%
+    );
+  }
+
+  .cs-hero-content {
+    position: relative;
+    z-index: 1;
+    padding-block: 6rem 4.5rem;
+    max-width: 1050px;
+  }
+
+  .cs-hero-layout {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+  }
+
+  .cs-hero-mascot {
+    width: 225px;
+    height: auto;
+    flex-shrink: 0;
+    filter: drop-shadow(0 0 22px rgba(56, 189, 248, 0.45));
+  }
+
+  .cs-hero-text {
+    max-width: 760px;
+    text-shadow: 0 2px 14px rgba(5, 5, 17, 0.85);
+  }
+
+  @media (max-width: 768px) {
+    .cs-hero-layout {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+
+    .cs-hero-mascot {
+      width: 120px;
+    }
+  }
+
+  .cs-badge {
+    display: inline-block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--cs-cyan);
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid var(--cs-border);
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 1.25rem;
+  }
+
+  .cs-hero h1 {
+    font-family: 'Aldrich', sans-serif;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 1.1;
+    font-weight: 700;
+    margin: 0 0 1.25rem;
+    letter-spacing: -0.02em;
+  }
+
+  .cs-accent-gradient {
+    background: linear-gradient(90deg, var(--cs-cyan), var(--cs-violet));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .cs-lead {
+    font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+    color: var(--cs-text);
+    margin: 0 0 2rem;
+    max-width: 64ch;
+  }
+
+  .cs-hero-actions,
+  .cs-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  /* BUTTONS */
+  .cs-btn-primary,
+  .cs-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .cs-btn-primary {
+    background: linear-gradient(90deg, #4f46e5 0%, var(--cs-gold) 100%);
+    color: #ffffff;
+    box-shadow: 0 0 20px rgba(79, 70, 229, 0.3);
+  }
+
+  .cs-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(200, 155, 60, 0.35);
+  }
+
+  .cs-btn-secondary {
+    background: rgba(15, 23, 42, 0.75);
+    color: var(--cs-text);
+    border: 1px solid var(--cs-border);
+  }
+
+  .cs-btn-secondary:hover {
+    border-color: var(--cs-cyan);
+    transform: translateY(-2px);
+  }
+
+  /* STATS STRIP */
+  .cs-stats-strip {
+    background: var(--cs-bg-alt);
+    border-bottom: 1px solid var(--cs-border);
+    padding-block: 2rem;
+  }
+
+  .cs-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .cs-stat-num {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--cs-cyan);
+    font-family: 'Aldrich', ui-monospace, monospace;
+  }
+
+  .cs-stat-label {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cs-muted);
+  }
+
+  /* SECTIONS */
+  .cs-section {
+    padding-block: 5rem;
+  }
+
+  .cs-section-alt {
+    background: var(--cs-bg-alt);
+    border-block: 1px solid rgba(56, 189, 248, 0.12);
+  }
+
+  .cs-section-header {
+    max-width: 720px;
+    margin-bottom: 2.75rem;
+  }
+
+  .cs-eyebrow {
+    display: block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--cs-violet);
+    margin-bottom: 0.6rem;
+  }
+
+  .cs-section-header h2,
+  .cs-cta-box h2 {
+    font-family: 'Aldrich', sans-serif;
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    line-height: 1.2;
+    margin: 0 0 1rem;
+    color: #ffffff;
+  }
+
+  .cs-section-header p {
+    color: var(--cs-muted);
+    margin: 0;
+  }
+
+  /* WALKTHROUGH VIDEO */
+  .cs-video-frame {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--cs-border);
+    background: #000000;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65), 0 0 35px rgba(56, 189, 248, 0.08);
+  }
+
+  .cs-demo-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000000;
+  }
+
+  /* WALKTHROUGH TIMELINE */
+  .cs-walkthrough-steps {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0 0;
+    display: grid;
+    gap: 1rem;
+  }
+
+  .cs-walkthrough-steps li {
+    display: grid;
+    grid-template-columns: 115px 1fr;
+    gap: 1.25rem;
+    align-items: start;
+    background: var(--cs-surface);
+    border: 1px solid var(--cs-border);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    font-size: 0.94rem;
+    color: var(--cs-muted);
+  }
+
+  .cs-walkthrough-steps strong {
+    color: #ffffff;
+  }
+
+  .cs-walkthrough-steps code {
+    font-size: 0.85em;
+    color: var(--cs-cyan);
+    background: rgba(56, 189, 248, 0.1);
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+  }
+
+  .cs-timestamp {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--cs-cyan);
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid var(--cs-border);
+    border-radius: 4px;
+    padding: 0.2rem 0.5rem;
+    text-align: center;
+  }
+
+  @media (max-width: 640px) {
+    .cs-walkthrough-steps li {
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+    }
+
+    .cs-timestamp {
+      width: fit-content;
+    }
+  }
+
+  /* CARDS */
+  .cs-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .cs-card {
+    background: var(--cs-surface);
+    border: 1px solid var(--cs-border);
+    border-radius: 10px;
+    padding: 1.75rem;
+    backdrop-filter: blur(8px);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .cs-card:hover {
+    border-color: var(--cs-border-hover);
+    transform: translateY(-3px);
+  }
+
+  .cs-card h3 {
+    font-family: 'Aldrich', sans-serif;
+    font-size: 1.15rem;
+    color: #ffffff;
+    margin: 0 0 0.75rem;
+  }
+
+  .cs-card p {
+    font-size: 0.95rem;
+    color: var(--cs-muted);
+    margin: 0;
+  }
+
+  .cs-card code {
+    font-size: 0.85em;
+    color: var(--cs-cyan);
+    background: rgba(56, 189, 248, 0.1);
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+  }
+
+  /* GALLERY */
+  .cs-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+  }
+
+  .cs-figure {
+    margin: 0;
+    background: var(--cs-surface);
+    border: 1px solid var(--cs-border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .cs-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* HOVER ZOOM ON GALLERY CARDS */
+  .cs-img-zoom {
+    display: block;
+    overflow: hidden;
+    cursor: zoom-in;
+    border-bottom: 1px solid var(--cs-border);
+  }
+
+  .cs-img-zoom img {
+    transition: transform 0.35s ease;
+  }
+
+  .cs-img-zoom:hover img {
+    transform: scale(1.08);
+  }
+
+  .cs-figure figcaption {
+    padding: 1.25rem 1.5rem;
+    font-size: 0.92rem;
+    color: var(--cs-muted);
+  }
+
+  .cs-figure figcaption strong {
+    color: #ffffff;
+  }
+
+  .cs-caption-lead {
+    margin: 0 0 0.85rem;
+  }
+
+  .cs-caption-list {
+    margin: 0;
+    padding-left: 1.15rem;
+    display: grid;
+    gap: 0.55rem;
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+
+  .cs-caption-list li::marker {
+    color: var(--cs-cyan);
+  }
+
+  .cs-caption-list code {
+    font-size: 0.82em;
+    color: var(--cs-cyan);
+    background: rgba(56, 189, 248, 0.1);
+    padding: 0.08rem 0.3rem;
+    border-radius: 4px;
+  }
+
+  /* FULL-WIDTH PIPELINE DIAGRAM */
+  .cs-diagram-frame {
+    margin: 0;
+    background: var(--cs-surface);
+    border: 1px solid var(--cs-border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+  }
+
+  .cs-diagram-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: opacity 0.2s ease;
+  }
+
+  .cs-diagram-frame a:hover img {
+    opacity: 0.94;
+  }
+
+  .cs-diagram-frame figcaption {
+    padding: 0.85rem 1.25rem;
+    font-size: 0.85rem;
+    color: var(--cs-muted);
+    text-align: right;
+    border-top: 1px solid var(--cs-border);
+  }
+
+  /* CTA BOX */
+  .cs-cta-box {
+    background: linear-gradient(135deg, rgba(17, 24, 39, 0.92), rgba(30, 27, 75, 0.65));
+    border: 1px solid var(--cs-border);
+    border-radius: 14px;
+    padding: clamp(2rem, 4vw, 3.5rem);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .cs-cta-text p {
+    color: var(--cs-muted);
+    max-width: 68ch;
+    margin: 0;
+  }
+
+  @media (min-width: 900px) {
+    .cs-cta-box {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cs-cta-actions {
+      flex-direction: column;
+      min-width: 260px;
+    }
+  }
+
+  /* --- KNOCKOUT VIDEO MASK MOTTO --- */
+  .cs-motto-section {
+    padding-bottom: 4rem;
+  }
+
+  .video-text-wrapper {
+    position: relative;
+    height: 120px;
+    overflow: hidden;
+    width: 60%;
+    margin-left: auto;
+    background-color: #000000;
+    mix-blend-mode: screen;
+  }
+
+  .text-video-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    z-index: 1;
+  }
+
+  .knockout-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: #000000;
+    color: #ffffff;
+    mix-blend-mode: multiply;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .video-masked-text {
+    font-size: clamp(1.8rem, 3.8vw, 3.5rem);
+    font-weight: 900;
+    letter-spacing: 5px;
+    margin: 0;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 768px) {
+    .video-text-wrapper {
+      width: 100%;
+    }
+  }
+</style>
